@@ -150,7 +150,7 @@ def main(data_dir: str, *, push_to_hub: bool = False):
     # Optionally push to the Hugging Face Hub
     if push_to_hub:
         dataset.push_to_hub(
-            tags=["libero", "panda", "rlds"],
+            tags=["panda", "rlds"],
             private=False,
             push_videos=True,
             license="apache-2.0",
