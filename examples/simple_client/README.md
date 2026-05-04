@@ -11,7 +11,7 @@ uv run examples/simple_client/main.py --help
 ## With Docker
 
 ```bash
-export SERVER_ARGS="--env ALOHA_SIM"
+export SERVER_ARGS="--env ALOHA"
 docker compose -f examples/simple_client/compose.yml up --build
 ```
 

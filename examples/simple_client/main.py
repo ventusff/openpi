@@ -18,7 +18,6 @@ class EnvMode(enum.Enum):
     """Supported environments."""
 
     ALOHA = "aloha"
-    ALOHA_SIM = "aloha_sim"
     DROID = "droid"
     LIBERO = "libero"
 
@@ -38,7 +37,7 @@ class Args:
     # Path to save the timings to a parquet file. (e.g., timing.parquet)
     timing_file: pathlib.Path | None = None
     # Environment to run the policy in.
-    env: EnvMode = EnvMode.ALOHA_SIM
+    env: EnvMode = EnvMode.ALOHA
 
 
 class TimingRecorder:
@@ -117,7 +116,6 @@ class TimingRecorder:
 def main(args: Args) -> None:
     obs_fn = {
         EnvMode.ALOHA: _random_observation_aloha,
-        EnvMode.ALOHA_SIM: _random_observation_aloha,
         EnvMode.DROID: _random_observation_droid,
         EnvMode.LIBERO: _random_observation_libero,
     }[args.env]
